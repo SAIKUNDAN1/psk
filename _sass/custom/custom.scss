@@ -1,0 +1,94 @@
+// Custom CSS to avoid the "blank" look
+.site-header {
+    border-bottom: 2px solid #3451b2;
+    background-color: #fbfbfb;
+}
+
+.side-nav {
+    background-color: #ffffff;
+    border-right: 1px solid #eeeeee;
+}
+
+// Inline code (subtle, non-breaking)
+code {
+    color: #3451b2;
+    background-color: #f0f4ff;
+    padding: 0.1em 0.3em;
+    border-radius: 3px;
+    font-size: 0.9em;
+    font-family: ui-monospace, SFMono-Regular, SF Mono, Menlo, Consolas, Liberation Mono, monospace;
+    white-space: nowrap;
+}
+
+// Block code styling (specifically for code blocks)
+div.highlighter-rouge,
+pre.highlight {
+    background-color: #f8f9ff;
+    border: 1px solid #e1e4f3;
+    border-left: 4px solid #3451b2;
+    border-radius: 6px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+    margin: 1.5rem 0;
+    padding: 1rem;
+    overflow-x: auto;
+
+    code {
+        display: block; // Ensure block-level behavior for code in blocks
+        background-color: transparent;
+        color: #333333;
+        font-size: 1.05rem !important;
+        line-height: 1.6;
+        padding: 0;
+        white-space: pre; // Restore pre-wrap behavior for blocks
+    }
+}
+
+.btn-primary {
+    background-color: #3451b2;
+    border-color: #3451b2;
+
+    &:hover {
+        background-color: darken(#3451b2, 10%);
+    }
+}
+
+// Tables
+table {
+    border-collapse: collapse;
+    width: 100%;
+    margin: 1.5rem 0;
+    border: 1px solid #e1e4f3;
+
+    th,
+    td {
+        border: 1px solid #e1e4f3;
+        padding: 0.75rem;
+        text-align: left;
+    }
+
+    th {
+        background-color: #f8f9ff;
+        color: #3451b2;
+        font-weight: 700;
+    }
+
+    tr:nth-child(even) {
+        background-color: #fbfbfb;
+    }
+}
+
+// Ensure the side nav text is also bolder and more visible
+.nav-list-link {
+    font-weight: 500;
+    color: #333333;
+    transition: color 0.2s ease-in-out;
+
+    &.active {
+        color: #3451b2;
+        font-weight: 700;
+    }
+
+    &:hover {
+        color: #3451b2;
+    }
+}
